@@ -1,0 +1,8 @@
+.hello_words {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+  width: 1000px;
+  height: 100px;
+}
